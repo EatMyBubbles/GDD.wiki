@@ -1,32 +1,41 @@
 ## Game Design
 ### Objective
-[explain the goal of the game]
+The goal of the game is to keep the ball/object in play. The player must hit the objectives in the middle of the screen and survive as long as possible in order to get the highest possible score.
 
 ### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+the player(s) uses 2 fingers to control each paddle, trying to keep the ball in play as it bounces around (basically Pong). the ball hits random objects in the middle of the playing field to rack up points. these objects are TBD. speed of the ball gets faster as the game goes on.
 
 ### Level Design
-[describe what a typical level or puzzle would look like]
+no levels. just a playing field where the player(s) must get as many points as possible.
 
 
 ## Technical
 ### Scenes
-* [list the different scenes/screens used in the game]
+* Title screen
+ * Play button
+ * options button
+ * how to play button?
+ * background image of something
 
 ### Controls/Input
-[describe the control scheme used in the game]
+touch and drag the sides of the screen to control the paddles.
 
 ### Classes/CCBs
 * Scenes
   * [list SpriteBuilder scenes used]
 * Nodes/Sprites
-  * [list SpriteBuilder nodes/sprites used]
+  * paddle sprites
+  * ball sprites
+  * object sprites
+  * buttons (play, options, pause, etc)
 
 
 ## MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 ### Week 1 (7/7 - 7/11/2014)
-* [goals for the week]
+* get started with Spritebuilder and gimp
+* get familiar with GIMP 
+* start artwork of the paddles and ball etc.
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
