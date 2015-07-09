@@ -33,9 +33,9 @@ touch and drag the sides of the screen to control the paddles.
 ## MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 ### Week 1 (7/7 - 7/11/2014)
-* get started with Spritebuilder and gimp
-* get familiar with GIMP 
-* start artwork of the paddles and ball etc.
+* get started on core gameplay
+* use placeholder art
+* ball physics
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
