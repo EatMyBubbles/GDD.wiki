@@ -3,7 +3,7 @@
 The goal of the game is to keep the ball/object in play. The player must hit the objectives in the middle of the screen and survive as long as possible in order to get the highest possible score.
 
 ### Gameplay Mechanics
-the player(s) uses 2 fingers to control each paddle, trying to keep the ball in play as it bounces around (basically Pong). the ball hits random objects in the middle of the playing field to rack up points. these objects are TBD. speed of the ball gets faster as the game goes on.
+the player(s) uses 2 fingers to control the paddles, trying to keep the ball in play as it bounces around (basically Pong). the ball hits random objects in the middle of the playing field to rack up points. these objects are TBD. speed of the ball gets faster as the game goes on.
 
 ### Level Design
 no levels. just a playing field where the player(s) must get as many points as possible.
