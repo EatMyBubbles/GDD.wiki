@@ -38,7 +38,9 @@ touch and drag the sides of the screen to control the paddles.
 * ball physics
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* connect the nodes/sprites to x-code
+* get the paddles to start moving
+* get the ball to start moving and bounce off walls and paddles
 
 ### Week 3 (7/21 - 7/25/2014)
 * [goals for the week]
